@@ -1,0 +1,5090 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Total SEO 0.18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: total-seo-complete-demo/src/Addon.php:192
+msgid "%1$s needs the Total SEO plugin (version %2$s or later) to be installed and active. Until then it does nothing."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:46 total-seo-complete-demo/src/Pkg/Cookies.php:96
+msgid "Working…"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:61
+msgid "General"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:62
+msgid "SEO checklist"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:63 total-seo-complete-demo/src/Admin/Admin.php:722
+msgid "Content types"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:64 total-seo-complete-demo/src/Modules/Metabox/Metabox.php:125
+msgid "Social"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:65
+msgid "Sitemap & robots"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:68 total-seo-complete-demo/src/Modules/Metabox/Metabox.php:127
+msgid "Schema"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:74
+msgid "Audit"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:77 total-seo-complete-demo/src/Admin/Admin.php:552
+msgid "Images"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:83
+msgid "AI autopilot"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:89
+msgid "Links"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:95 total-seo-complete-demo/src/Admin/Admin.php:618
+msgid "Import"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:98 total-seo-complete-demo/src/Admin/Admin.php:416 total-seo-complete-demo/src/Admin/Admin.php:786
+msgid "Redirects"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:99
+msgid "404 log"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:101
+msgid "Help"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:149
+#, php-format
+msgid "Another SEO plugin is active (%s). Import its data in the Import tab, then deactivate it, or the page will have duplicate titles, descriptions and structured data."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:157 total-seo-complete-demo/src/Admin/CleanerPage.php:183
+msgid "Settings saved."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:158
+msgid "Redirect added."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:159 total-seo-complete-demo/src/Admin/CleanerPage.php:214 total-seo-complete-demo/src/Admin/ConsentPage.php:112 total-seo-complete-demo/src/Admin/ToolsPage.php:70
+msgid "Deleted."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:160
+msgid "The .htaccess file was updated and the site responds correctly."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:223
+msgid "Meta tags (title, description, canonical, robots, Open Graph, Twitter)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:224
+msgid "Editor panel with SEO and readability analysis"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:225
+msgid "XML sitemap"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:226
+msgid "robots.txt"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:227
+msgid "Redirects and 404 log"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:228
+msgid "llms.txt for AI assistants"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:229
+msgid "Structured data (schema.org)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:230
+msgid "WooCommerce (only active when WooCommerce is installed)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:231
+msgid "Image alt text, title and caption"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:232
+msgid "IndexNow (notify search engines of changes)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:233
+msgid "Import from Yoast SEO, Rank Math and All in One SEO"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:234
+msgid "AI assistant (optional, uses your own API key)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:235
+msgid "AI autopilot: fills SEO fields and writes blog posts from a topic queue"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:236
+msgid "Broken link checker"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:237
+msgid "Breadcrumbs: [tseo_breadcrumbs] shortcode and template function"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:238
+msgid "hreflang for translations outside Polylang and WPML"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:239
+msgid "Site audit with score (runs only when you press the button)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:240
+msgid "Content tools: table of contents, related posts, share buttons, reading time, FAQ"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:241
+msgid "Google: PageSpeed, Core Web Vitals, Search Console and GA4 (read-only)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:252
+msgid "Modules"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:256
+msgid "A disabled module loads no code at all."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:258
+msgid "Title separator"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:265
+msgid "Title template (content)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:266
+msgid "Title template (home page)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:267
+msgid "Title template (categories, tags, taxonomies)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:268
+msgid "Default meta description"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:275
+#, php-format
+msgid "Variables: %%title%%, %%sitename%%, %%tagline%%, %%sep%%, %%excerpt%%, %%category%%, %%date%%, %%author%%, %%term%%."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:277
+msgid "Uninstall"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:278
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:287
+msgid "Do not index these content types"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:291
+msgid "You can override this for each item in the editor panel."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:292
+msgid "Do not index these taxonomies"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:296
+msgid "Other archives"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:297
+msgid "Author archives"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:298
+msgid "Date archives"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:299
+msgid "Search results"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:302
+msgid "Breadcrumbs"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:304
+msgid "Separator. Add [tseo_breadcrumbs] to a page, or echo tseo_breadcrumbs(); to your theme."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:307
+msgid "Language versions (hreflang)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:309
+msgid "A multilingual plugin is active and already prints the hreflang tags, so this module stays silent."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:311
+msgid "Language of this site"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:313
+msgid "For example es-ES. Set the translated pages in the \"language versions\" box of each page."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:314
+msgid "Home page versions"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:326
+msgid "Output Open Graph and Twitter Card tags"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:327
+msgid "Twitter card type"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:328
+msgid "Summary with large image"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:328
+msgid "Summary"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:331
+msgid "Twitter / X username"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:333
+msgid "Default social image"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:335 total-seo-complete-demo/src/Admin/Admin.php:677 total-seo-complete-demo/src/Modules/Metabox/Metabox.php:165
+msgid "Select image"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:336
+msgid "Used when a page has no social image and no featured image. Recommended size: 1200×630 px."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:354
+msgid "Updated automatically when you publish, edit or delete content."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:357
+msgid "Virtual file, generated on request from these settings."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:360
+msgid "Key file. Changed URLs are sent to search engines automatically when you publish, update or remove content."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:365
+msgid "A physical robots.txt file exists in your site root and overrides the virtual one. Delete it to use these settings."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:368
+msgid "Search engines are discouraged from indexing this site (Settings → Reading)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:373
+msgid "Post types in the sitemap"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:377
+msgid "Leave all unchecked to include every public type (except those set to noindex)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:378
+msgid "Taxonomies in the sitemap"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:382
+msgid "URLs per sitemap"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:384
+msgid "Block AI crawlers"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:388
+msgid "Adds a \"Disallow: /\" group for each checked crawler. Well-behaved bots respect it; it is not a security measure."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:389
+msgid "Extra robots.txt rules"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:401
+msgid "Add redirect"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:405
+msgid "/old-url/"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:406
+msgid "/new-url/ or https://…"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:411
+msgid "Regular expression"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:412
+msgid "Add"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:413
+msgid "Regular expressions can use groups in the target, e.g. source ^/blog/(.*)$ and target /news/$1. A 410 code needs no target."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:419
+msgid "Search"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:422 total-seo-complete-demo/src/Admin/Admin.php:614 total-seo-complete-demo/src/Admin/Admin.php:624
+msgid "Source"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:422
+msgid "Target"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:422 total-seo-complete-demo/src/Admin/SnippetsPage.php:100 total-seo-complete-demo/src/Admin/ToolsPage.php:269
+msgid "Code"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:422 total-seo-complete-demo/src/Admin/Admin.php:459
+msgid "Hits"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:424
+msgid "No redirects yet."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:436 total-seo-complete-demo/src/Admin/Admin.php:767
+msgid "Enable"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:436
+msgid "Disable"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:437 total-seo-complete-demo/src/Admin/Admin.php:473 total-seo-complete-demo/src/Admin/CleanerPage.php:152 total-seo-complete-demo/src/Admin/SnippetsPage.php:76 total-seo-complete-demo/src/Admin/ToolsPage.php:251
+msgid "Delete"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:447 total-seo-complete-demo/src/Admin/ConsentPage.php:259 total-seo-complete-demo/src/Admin/SpeedPage.php:49 total-seo-complete-demo/src/Admin/ToolsPage.php:159
+msgid "Options"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:449
+msgid "Create a 301 redirect automatically when the URL of published content changes"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:450
+msgid "Log 404 errors (kept for 90 days)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:458
+msgid "Clear log"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:459
+msgid "Last seen (UTC)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:459
+msgid "Referrer"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:461
+msgid "No 404 errors logged."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:471
+msgid "Redirect"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:495
+msgid "Reads your published content and checks every link, in small steps, only while you keep this page open. Links that block automatic checks (error 401, 403, 429) are not reported."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:495
+msgid "Scan links"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:498
+msgid "Ignore links containing"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:498
+msgid "One part of an address per line, for example facebook.com"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:502
+msgid "Broken links"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:504
+msgid "No broken links found yet."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:507
+msgid "Link"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:507
+msgid "Problem"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:507
+msgid "Found in"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:510
+msgid "No answer"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:533
+msgid "Optional. When on, a \"Write with AI\" button appears next to the SEO title, meta description and focus keyword in the editor. Only the text of the page you are editing is sent, and only when you click. Without a key the plugin keeps working with automatic defaults."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:535 total-seo-complete-demo/src/Admin/ConsentPage.php:318 total-seo-complete-demo/src/Modules/Consent/Consent.php:78 total-seo-complete-demo/src/Modules/Consent/Consent.php:193
+msgid "Provider"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:539
+msgid "API key"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:541
+msgid "Saved (leave empty to keep it)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:542
+msgid "Stored encrypted in the database and never shown again. Create it in your provider account; the provider bills you directly. Use a key with a spending limit."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:544
+msgid "Delete the saved key"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:546
+msgid "Model"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:548
+msgid "Leave empty for the suggested model of the provider. Model names change over time: if you get an error, check the current name in your provider documentation."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:549
+msgid "Endpoint (OpenAI-compatible only)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:551
+msgid "Base URL that serves /chat/completions, for example a local Ollama (http://localhost:11434/v1) or Azure/OpenRouter/Groq."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:553
+msgid "Send the image to the provider so it can describe it"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:554
+msgid "Gives much better alt text, but the (reduced) image leaves your server. Only used when AI alt text is enabled in the Images tab. Your model must support images."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:554
+msgid "Output language"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:556
+msgid "\"auto\" writes in the language of the content. Or type a language, for example Spanish."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:560
+msgid "Test connection"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:567 total-seo-complete-demo/src/Admin/Admin.php:642 total-seo-complete-demo/src/Admin/Admin.php:857 total-seo-complete-demo/src/Admin/Admin.php:885 total-seo-complete-demo/src/Admin/Admin.php:915 total-seo-complete-demo/src/Admin/Admin.php:937 total-seo-complete-demo/src/Admin/CleanerPage.php:22 total-seo-complete-demo/src/Admin/ConsentPage.php:24 total-seo-complete-demo/src/Admin/ConsentPage.php:136 total-seo-complete-demo/src/Admin/Panel.php:198 total-seo-complete-demo/src/Admin/Runner.php:29 total-seo-complete-demo/src/Admin/SettingsIO.php:22 total-seo-complete-demo/src/Admin/SnippetsPage.php:119 total-seo-complete-demo/src/Admin/ToolsPage.php:20 total-seo-complete-demo/src/Admin/ToolsPage.php:225 total-seo-complete-demo/src/Modules/Cache/Cache.php:422 total-seo-complete-demo/src/Modules/Duplicate/Duplicate.php:33 total-seo-complete-demo/src/Modules/Metabox/Suggest.php:16 total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:214
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:574
+msgid "Connection works."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:584
+msgid "On upload"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:585
+msgid "Fill in the fields below automatically when an image is uploaded"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:587
+msgid "Write the alt text with AI (falls back to the free text if the AI fails)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:589
+msgid "Text is based on"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:590
+msgid "Post title and file name"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:590
+msgid "Title of the post the image is in"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:590
+msgid "File name"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:593
+msgid "Generated on your server, with no external service. Camera-style file names (IMG_1234) are ignored."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:594
+msgid "Fields to fill"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:595
+msgid "Alt text"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:595 total-seo-complete-demo/src/Admin/ConsentPage.php:274 total-seo-complete-demo/src/Admin/ToolsPage.php:144
+msgid "Title"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:595
+msgid "Caption"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:595 total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:161
+msgid "Description"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:598
+msgid "Only empty fields are filled; what you wrote is never replaced."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:599
+msgid "Front end"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:600
+msgid "Show a generated alt text for images that have none (nothing is saved)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:604
+msgid "Existing images"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:608
+msgid "Fill missing alt texts"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:613
+msgid "Copies titles, descriptions, focus keywords, social data, canonical and robots settings into Total SEO. Existing Total SEO values are never overwritten and nothing is deleted from the other plugin, so you can run it safely and deactivate the other plugin afterwards."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:614
+msgid "Posts with data"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:622
+msgid "Variables with no equivalent are removed from imported titles and descriptions."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:624
+msgid "Redirects and global settings"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:624
+msgid "Redirects that already exist here are skipped. Title separator and templates are imported only if you have not changed them in Total SEO. Yoast redirects need Yoast Premium."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:624
+msgid "Redirects found"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:628
+msgid "Import redirects"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:628 total-seo-complete-demo/src/Admin/SettingsIO.php:93
+msgid "Import settings"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:653
+msgid "%1$d redirects imported, %2$d skipped (already existed or not valid)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:668
+msgid "The site is"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:669
+msgid "An organization or business"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:669
+msgid "A person"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:672 total-seo-complete-demo/src/Admin/ConsentPage.php:318 total-seo-complete-demo/src/Admin/SnippetsPage.php:68 total-seo-complete-demo/src/Admin/SnippetsPage.php:86 total-seo-complete-demo/src/Admin/ToolsPage.php:247 total-seo-complete-demo/src/Admin/ToolsPage.php:262 total-seo-complete-demo/src/Modules/Consent/Consent.php:77 total-seo-complete-demo/src/Modules/Consent/Consent.php:193
+msgid "Name"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:674
+msgid "Leave empty to use the site title."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:675
+msgid "Logo or photo"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:678
+msgid "Profiles (sameAs)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:680
+msgid "One URL per line: social networks, Wikipedia, LinkedIn…"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:681
+msgid "Site graph"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:682
+msgid "Add the site search box (SearchAction)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:683
+msgid "Add breadcrumbs (BreadcrumbList)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:684
+msgid "Default type per content type"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:697 total-seo-complete-demo/src/Pkg/Tools.php:268
+msgid "None"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:700
+msgid "Any schema.org type (BlogPosting, Product, Event, Recipe, Course…). Each page can override it in the Schema tab of its editor panel, where you can add any items and properties."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:716
+msgid "Virtual file, rebuilt automatically when you publish, edit or delete content."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:719
+msgid "Introduction (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:721
+msgid "Shown after the site description. Explain who you are, what the site offers and who it is for."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:726
+msgid "Leave all unchecked to use pages, posts and products (if available)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:727
+msgid "Items per section"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:729 total-seo-complete-demo/src/Modules/Llms/Llms.php:141
+msgid "Key pages"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:730
+msgid "List only the pages marked as key pages"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:731
+msgid "Mark a page in the Advanced tab of its editor panel (\"Include in llms.txt as a key page\"). Key pages are always listed first."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:734
+msgid "Preview"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:737
+msgid "Suggestions to be found by AI assistants"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:739
+msgid "Write a clear introduction: who you are, what you offer and who it is for."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:740
+msgid "Mark your most important pages as key pages and keep their meta descriptions short and factual."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:741
+msgid "Structure content with descriptive headings (H2/H3), ideally phrased as questions, and answer them directly in the first lines."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:742
+msgid "Show the author and the update date, and add structured data (schema.org)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:743
+msgid "Do not block the AI crawlers you want to appear in (Sitemap & robots tab). Blocking training crawlers while allowing search crawlers is a common choice."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:744
+msgid "llms.txt is an emerging proposal and no major AI provider has confirmed that it uses it. Treat it as a low-cost extra, not as a ranking factor."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:756
+msgid "This server does not look like Apache or LiteSpeed (it may be Nginx), so .htaccess rules would have no effect."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:759
+msgid "Optional rules written to a marked block in .htaccess. Before each change a backup is created and the site is checked: if it returns a server error, the previous file is restored automatically. Keep FTP or hosting file access at hand just in case."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:771
+msgid "Apply to .htaccess"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:773
+msgid "Remove Total SEO rules"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:778
+msgid "Current block"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:784
+msgid "Getting started"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:784
+msgid "Open any post or page: the Total SEO panel below the editor has the focus keyword, SEO title, meta description, social data and advanced options. Leave title and description empty to use the automatic defaults defined in the General tab."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:785
+msgid "Sitemap and robots.txt"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:785
+msgid "Both files are virtual: nothing is written to disk and they update by themselves when content changes. If you have a physical robots.txt in your site root, delete it so the generated one is used."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:786
+msgid "Add 301 redirects manually or from the 404 log. Changing the URL of published content creates the redirect for you. Regular expressions are supported."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:787
+msgid "Google: get the PageSpeed Insights API key"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:788
+msgid "Go to console.cloud.google.com and sign in with a Google account."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:789
+msgid "Create a project (top bar, project selector, New project) or pick an existing one."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:790
+msgid "Open APIs and services, then Library, search for PageSpeed Insights API and click Enable."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:791
+msgid "Open APIs and services, then Credentials, click Create credentials and choose API key."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:792
+msgid "Copy the key. Optionally click Restrict key and limit it to the PageSpeed Insights API."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:793
+msgid "Paste it in the Google tab. The key is free; without it Google allows very few requests per day."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:795
+msgid "Google: connect Search Console and Analytics 4"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:796
+msgid "In the same Google Cloud project, open APIs and services, then Library, and enable Google Search Console API and Google Analytics Data API."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:797
+msgid "Open IAM and administration, then Service accounts, and click Create service account. Give it any name and finish without assigning roles."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:798
+msgid "Open the new account, go to the Keys tab, click Add key, Create new key, choose JSON and download the file. Keep it private."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:799
+msgid "Copy the e-mail address of the service account (it ends in iam.gserviceaccount.com)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:800
+msgid "In Search Console, open Settings, Users and permissions, Add user: paste that e-mail with the Restricted (read) permission."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:801
+msgid "In Google Analytics, open Admin, Property access management, Add user: paste that e-mail with the Viewer role."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:802
+msgid "In the Google tab, paste the whole content of the JSON file, the Search Console property (for example sc-domain:example.com) and the GA4 property ID (Admin, Property details)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:803
+msgid "Save and press the buttons to load the reports. If Google answers with permission denied, check that the e-mail was added in both places and the APIs are enabled."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:805
+msgid "Google Ads and AdSense"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:806
+msgid "Tracking: in the Tools tab paste your Google Ads conversion ID (it looks like AW-1234567890, found in Google Ads under Goals, Conversions, Tag setup) and, for AdSense, your publisher ID (ca-pub-…, found in AdSense under Account, Account information). Both load only after the visitor accepts marketing cookies when the cookie banner is on."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:807
+msgid "Conversion events (a purchase, a form) are best created inside Google Ads or Tag Manager; use Tag Manager if you need several of them."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:808
+msgid "ads.txt: with an AdSense ID, /ads.txt is served for you. Then, in AdSense, open Sites and check that the ads.txt status is Authorized."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:809
+msgid "Reports: Total SEO does not read Ads or AdSense numbers. Google only gives that data through its Ads API (it needs an approved developer token) and an interactive Google sign-in, which would mean running extra code and storing extra tokens. Look at the numbers in Google Ads and AdSense."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:811
+msgid "Meta Ads (Facebook and Instagram) and the Pixel"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:812
+msgid "Meta Ads use the same Pixel as Facebook and Instagram: nothing else has to be installed on the site."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:813
+msgid "In Meta Events Manager, create or open your Pixel and copy its ID (digits only). Paste it in the Tools tab as Facebook Pixel ID."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:814
+msgid "With WooCommerce, keep \"Shop events\" on: the Pixel then also reports ViewContent, AddToCart, InitiateCheckout and Purchase, which Meta needs to optimise your ads."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:815
+msgid "To sell from Facebook and Instagram shops, turn on the Product feed module and add its address as a data source in Meta Commerce Manager."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:816
+msgid "The server-side Conversions API is not included. The Pixel alone works, but browsers that block it will not be counted."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:818
+msgid "Varnish, Cloudflare and other edge caches"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:819
+msgid "In the CDN tab, turn on \"Send cache headers\": public pages tell the edge to keep them, and the cart, checkout, account and logged-in visitors are never cached."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:820
+msgid "Varnish: write its address in the CDN tab and allow PURGE requests from this server in your VCL. Every purge of the page cache is then forwarded to it."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:821
+msgid "Cloudflare: enter the zone ID and an API token with the Cache Purge permission. Also create a Cache Rule that makes HTML \"Eligible for cache\" and respects the origin headers, because Cloudflare does not cache HTML by default."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:822
+msgid "Check the headers with your browser: a cached page answers with Age or CF-Cache-Status: HIT."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:824
+msgid "Page builders"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:824
+msgid "Total SEO works with the block editor, Elementor, Divi, WPBakery, Beaver Builder, Bricks, Oxygen, Breakdance, Avada and any builder that renders through WordPress. Its SEO panel stays on the normal edit screen of each post (not inside the builder). Titles, descriptions, the AI autopilot, the audit and the broken link scan read the text from builder data too. Optimizations, cookie scripts and the page cache stay out of the way while a builder is open or previewing. If a builder page shows a visual problem, exclude it from Speed with the tseo_speed_skip filter."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/AuditPage.php:13
+msgid "Checks every published page against common SEO problems. It reads your database only and runs only when you press the button."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/AuditPage.php:14
+msgid "Run the audit again"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/AuditPage.php:14
+msgid "Run the audit"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/AuditPage.php:21
+msgid "%1$d pages checked on %2$s"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/AuditPage.php:23
+msgid "Site"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/AuditPage.php:27 total-seo-complete-demo/src/Modules/Audit/Checklist.php:28
+msgid "Content"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/AuditPage.php:30
+msgid "No problems found."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/AuditPage.php:45
+msgid "…and %d more"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ChecklistPage.php:68
+msgid "A quick review of the SEO basics of your site and of what Total SEO can do for it. Green items are done; for the rest, you get the reason and the way to fix it."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ChecklistPage.php:69
+msgid "of the required items are done"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ChecklistPage.php:83
+msgid "optional"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ChecklistPage.php:83
+msgid "Go there"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:46
+msgid "Cleaning deletes data for good. Make a full database backup first (your hosting panel or a backup plugin). Use the counts below to see what would be removed before you run anything."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:49
+msgid "Clean up"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:51
+msgid "Task"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:51
+msgid "Items"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:64
+msgid "Delete the selected items permanently?"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:64
+msgid "Clean selected"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:68
+msgid "Rules and schedule"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:70
+msgid "Revisions to keep per post"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:72
+msgid "Only for posts older than (months)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:74
+msgid "Example: keep 3 revisions in posts older than 6 months. Use 0 months to apply the rule to every post."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:75
+msgid "Run automatically"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:76 total-seo-complete-demo/src/Admin/ToolsPage.php:122
+msgid "Never"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:76
+msgid "Daily"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:76
+msgid "Weekly"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:76 total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:23
+msgid "Once a month"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:79
+msgid "Tasks to run automatically"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:86
+#, php-format
+msgid "Last automatic run: %s"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:89
+msgid "Save rules and schedule"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:99
+msgid "Autoloaded options"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:101
+#, php-format
+msgid "WordPress loads these options on every request. Total size: %s. Over 1 MB is usually worth reviewing."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:102
+msgid "Option"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:102 total-seo-complete-demo/src/Admin/CleanerPage.php:112
+msgid "Size"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:110
+msgid "Database tables"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:111
+msgid "Tables that do not belong to WordPress or to any installed plugin are marked as possibly left over from a plugin you removed. This is an estimate: check the name before dropping anything. A backup file is always created first."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:112
+msgid "Table"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:112
+msgid "Rows"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:112
+msgid "Belongs to"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:117
+msgid "WordPress / Total SEO"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:120
+msgid "Another site of the network"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:124
+#, php-format
+msgid "Active plugin: %s"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:128
+#, php-format
+msgid "Installed but inactive: %s"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:131
+msgid "Possibly left over from a removed plugin"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:136
+msgid "Back up this table and then drop it?"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:136
+msgid "Back up and drop"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:148
+msgid "Table backups"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:152
+msgid "Download"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:169
+msgid "Nothing selected."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:194
+msgid "Table %1$s dropped. Backup saved as %2$s."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/CleanerPage.php:202
+msgid "Invalid file."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:77
+msgid "Saved."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:105
+msgid "Catalogue saved."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:230
+msgid "Cookie banner and consent management. Add the cookie policy to a page with [tseo_cookie_policy] and a link to reopen the choices with [tseo_cookie_settings]."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:234
+msgid "Banner"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:237
+msgid "Centre of the screen"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:237
+msgid "Full-width bar at the bottom"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:237
+msgid "Bottom left corner"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:237
+msgid "Bottom right corner"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:240 total-seo-complete-demo/src/Admin/Panel.php:84 total-seo-complete-demo/src/Pkg/Tools.php:323
+msgid "Position"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:241
+msgid "Colours"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:241
+msgid "Buttons"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:241 total-seo-complete-demo/src/Pkg/Tools.php:308
+msgid "Background"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:241 total-seo-complete-demo/src/Modules/Metabox/Metabox.php:68 total-seo-complete-demo/src/Pkg/Tools.php:306
+msgid "Text"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:244
+msgid "European Union / EEA / Switzerland (GDPR, ePrivacy): ask before using optional cookies"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:244
+msgid "United Kingdom (UK GDPR, PECR): ask before using optional cookies"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:244
+msgid "United States (CCPA/CPRA and state laws): cookies run until the visitor opts out; \"Do not sell or share\" and Global Privacy Control are honoured"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:244
+msgid "Latin America (LGPD in Brazil, Mexico, Argentina, Colombia, Chile, Peru…): ask before using optional cookies"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:247
+msgid "Laws to apply"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:247
+msgid "Choose one or several. With one, it applies to every visitor. With several, the visitor's country is read from your CDN or host (for example Cloudflare) and the matching rules apply; if the country is unknown, the strictest rules (ask first) are used."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:249
+msgid "Ask again after (days)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:249
+msgid "When a visitor rejects the cookies, the banner appears again after this many days. 0 = keep the rejection for as long as an acceptance lasts. Visitors who have not answered see it on every page."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:250
+msgid "Keep an acceptance for (days)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:250
+msgid "Regulators recommend asking again at least once a year."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:251
+msgid "Privacy policy page"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:251
+msgid "Empty uses the privacy page set in WordPress (Settings → Privacy)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:252
+msgid "Cookie policy page"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:255
+msgid "Strict mode: only essential cookies until the visitor accepts, in every region (including the US and Global Privacy Control)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:256
+msgid "Block known scripts and frames until consent (Google, Meta, TikTok, LinkedIn, Hotjar, Clarity, YouTube, Vimeo, maps…)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:257
+msgid "Show a small \"Cookie settings\" button so visitors can change their mind"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:258
+msgid "Dim the page behind a centred banner"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:262 total-seo-complete-demo/src/Admin/SnippetsPage.php:73 total-seo-complete-demo/src/Pkg/Shop.php:131
+msgid "Off"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:262
+msgid "Basic: Google tags wait for consent"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:262
+msgid "Advanced: Google tags load and adapt to the choice"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:265
+msgid "Google Consent Mode v2"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:265
+msgid "Sends Google the visitor's choice for analytics and advertising. Needed for Google Ads audiences in the EEA."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:266
+msgid "Extra scripts to block"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:266
+msgid "One per line: part of the script or frame address (or of the inline code), a space and the category: preferences, statistics or marketing."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:268
+msgid "Keep a record of each choice (date, choice, rules applied and an anonymous visitor hash)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:268
+msgid "Delete records older than (days)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:269
+msgid "Proof of consent"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:269
+msgid "The IP address is never stored, only a one-way hash."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:270
+msgid "Ask everyone again"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:270
+msgid "Save and ask all visitors again (use it when you add new cookies or services)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:273
+msgid "Texts (empty = automatic, translated)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:274
+msgid "Accept button"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:274
+msgid "Reject button"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:274
+msgid "Customize button"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:274
+msgid "Save button"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:274
+msgid "Opt-out button (United States)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:277
+msgid "Message (ask-first laws)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:278
+msgid "Message (United States)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:286
+msgid "This tool helps you comply with cookie rules, but it is not legal advice. Check your own obligations, your privacy policy and the cookies your plugins add."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:294
+msgid "Cookie scanner"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:294
+msgid "Opens a sample of your pages (home, posts, pages, categories, shop…) in the background with every service allowed, and records the cookies that the server and the browser set. Run it again after adding plugins, forms, videos or tracking tags."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:295
+msgid "Scan my site"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:299
+#, php-format
+msgid "Last scan: %s"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:301
+msgid "Services detected on your pages:"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:304
+msgid "Cookies set by other websites (third-party) cannot be read by any scanner from your site: they are covered by the services detected above and by the built-in list of what each service sets."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:309
+msgid "Cookie catalogue"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:317
+msgid "A * at the end of a name matches any ending (for example _ga_*). \"Delete if rejected\" removes the cookie when its category is not accepted."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:318
+msgid "Category"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:318 total-seo-complete-demo/src/Modules/Consent/Consent.php:80 total-seo-complete-demo/src/Modules/Consent/Consent.php:193
+msgid "Duration"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:318 total-seo-complete-demo/src/Modules/Consent/Consent.php:79 total-seo-complete-demo/src/Modules/Consent/Consent.php:193
+msgid "Purpose"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:318
+msgid "Delete if rejected"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:318 total-seo-complete-demo/src/Modules/Metabox/Metabox.php:63
+msgid "Remove"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:323
+msgid "Not classified"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:325
+msgid "New cookie…"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:337
+msgid "Save catalogue"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:344
+msgid "Consent records"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:346
+msgid "Accepted all"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:346
+msgid "Rejected all"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:346
+msgid "Customized"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:346
+msgid "Opted out of sale or sharing"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:348
+msgid "No records yet."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:351
+msgid "Last 30 days:"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:355
+msgid "Download CSV"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:355
+msgid "Delete all records?"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:355
+msgid "Delete all records"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:20
+msgid "Content tools"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:53
+msgid "Where to use it"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:55
+msgid "Content types that get the automatic extras"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:59 total-seo-complete-demo/src/Admin/Panel.php:62
+msgid "Table of contents"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:60
+msgid "Built from the headings of the post. Use [tseo_toc] to place it yourself."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:63
+msgid "Insert it automatically before the first heading"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:64
+msgid "Minimum headings to show it"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:65
+msgid "Headings included"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:66 total-seo-complete-demo/src/Admin/Panel.php:76
+msgid "Title (empty = automatic, translated)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:70
+msgid "Related posts"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:71
+msgid "Use [tseo_related] to place it yourself."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:73
+msgid "Show related posts after the content"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:74
+msgid "How many"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:75
+msgid "Related by"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:75
+msgid "Categories and tags"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:75
+msgid "Categories"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:75
+msgid "Tags"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:80
+msgid "Share buttons"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:81
+msgid "Plain links: no scripts, no trackers. Use [tseo_share] to place them yourself."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:83
+msgid "Show share buttons"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:84
+msgid "After the content"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:84
+msgid "Before the content"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:84
+msgid "Both"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:85
+msgid "Networks"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:85
+msgid "E-mail"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:85 total-seo-complete-demo/src/Modules/Metabox/Metabox.php:86
+msgid "Copy link"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:89
+msgid "Reading time and FAQ"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:90
+msgid "Reading time: [tseo_reading_time]. FAQ with structured data: [tseo_faq][tseo_q q=\"Question\"]Answer[/tseo_q][/tseo_faq]."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:92
+msgid "Reading time"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:93
+msgid "Show it automatically before the content"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:94
+msgid "Words per minute"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Panel.php:204 total-seo-complete-demo/src/Admin/Runner.php:61 total-seo-complete-demo/src/Admin/Runner.php:79
+msgid "Unknown request."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Runner.php:57
+#, php-format
+msgid "Written: %s (see Posts)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SettingsIO.php:83
+msgid "Settings imported."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SettingsIO.php:83
+msgid "That file is not a Total SEO settings export."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SettingsIO.php:89
+msgid "Export and import Total SEO settings"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SettingsIO.php:89
+msgid "Move your configuration to another site. Passwords and API keys are never exported. Redirects, snippets and per-page SEO data are not part of this file."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SettingsIO.php:90
+msgid "Download settings"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:31
+msgid "Run everywhere"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:32
+msgid "Run on the public site only"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:33
+msgid "Run in the dashboard only"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:34
+msgid "Header (before </head>)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:35
+msgid "Right after <body>"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:36
+msgid "Footer (before </body>)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:37
+msgid "Shortcode [tseo_snippet id=\"…\"]"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:40
+msgid "Everywhere"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:41
+msgid "Front page only"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:42
+msgid "Single posts and pages only"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:43
+msgid "Visitors who are not logged in"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:44
+msgid "Logged-in users only"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:51
+msgid "Snippets can only be managed by administrators who are allowed to edit unfiltered HTML."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:60
+msgid "TSEO_SNIPPETS_OFF is defined in wp-config.php: no snippet runs."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:62
+msgid "PHP is checked for syntax before it can be switched on, runs inside a safety net, and a snippet that causes an error is switched off automatically. If you ever lock yourself out, add define( 'TSEO_SNIPPETS_OFF', true ); to wp-config.php to stop all snippets. Only add code you understand and trust."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:64
+msgid "Your snippets"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:66
+msgid "Nothing yet."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:68 total-seo-complete-demo/src/Admin/SnippetsPage.php:87
+msgid "Type"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:68 total-seo-complete-demo/src/Admin/ToolsPage.php:247 total-seo-complete-demo/src/Admin/ToolsPage.php:263
+msgid "Where"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:68 total-seo-complete-demo/src/Admin/SnippetsPage.php:103
+msgid "Status"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:73
+msgid "On"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:74
+msgid "Turn off"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:74 total-seo-complete-demo/src/Admin/SnippetsPage.php:103
+msgid "Turn on"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:75 total-seo-complete-demo/src/Admin/ToolsPage.php:251
+msgid "Edit"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:76 total-seo-complete-demo/src/Admin/ToolsPage.php:251
+msgid "Delete this snippet?"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:82 total-seo-complete-demo/src/Admin/ToolsPage.php:256
+msgid "Edit snippet"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:82
+msgid "Add snippet"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:99
+msgid "The last choice (who sees it) applies to header, footer and body snippets."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:100
+msgid "PHP: write it without the opening <?php tag."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:101
+msgid "Order"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:101
+msgid "Lower numbers run first."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:102
+msgid "Note"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:105 total-seo-complete-demo/src/Admin/ToolsPage.php:271
+msgid "Save snippet"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SnippetsPage.php:147
+msgid "Untitled"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:33
+msgid "Page cache"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:38
+#, php-format
+msgid "Another page-cache plugin is active (%s), so the Total SEO page cache is paused to avoid conflicts. Content changes still notify it. Deactivate that plugin if you want to use this cache instead."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:42
+msgid "Cache active. %1$d pages stored (%2$s KB)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:42 total-seo-complete-demo/src/Modules/Cache/Cache.php:414
+msgid "Purge cache"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:46
+#, php-format
+msgid "Detected on this server: %s. The Total SEO cache works alongside host-level caching; when content changes, LiteSpeed is told to purge too. If your host already caches pages at server level, you can leave this module off and still use the optimizations below."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:48
+msgid "Pages are cached only for visitors who are not logged in, and never for cart, checkout, account, search, 404 or pages with unknown query strings. The cache is cleared automatically when you publish or update content, approve comments, change the theme, menus, widgets or plugins."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:49
+msgid "Lifetime (hours)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:50
+msgid "Separate cache for mobile devices"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:50
+msgid "Only needed if your theme serves different HTML to mobile visitors."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:51
+msgid "Preload the cache after it is purged"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:51
+msgid "Visits your pages a few at a time in the background so the first visitor is already fast."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:53
+msgid "Never cache these URLs"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:53
+msgid "One path per line; * is a wildcard. Example: /mi-cuenta/*"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:54
+msgid "Never cache when these cookies exist"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:54
+msgid "One cookie name (or start of the name) per line. Logged-in, comment and WooCommerce cart cookies are already excluded."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:55
+msgid "Ignored query parameters"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:55
+msgid "Marketing parameters that do not change the page, separated by commas. A page with any other parameter is not cached."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:59
+msgid "Optimizations"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:59
+msgid "Changes to the HTML apply only to visitors who are not logged in. Turn options on one at a time and check your site after each one."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:60
+msgid "Images and HTML"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:61
+msgid "Lazy-load images and iframes"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:61
+msgid "The first images are left alone because they are usually visible on load and should appear immediately."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:62
+msgid "Images not to lazy-load (the first ones on the page):"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:63
+msgid "Minify HTML"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:63
+msgid "Removes comments and indentation. Scripts, styles and preformatted text are left untouched."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:65
+msgid "JavaScript"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:66
+msgid "Defer JavaScript files"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:66
+msgid "Loads scripts after the page is parsed. jQuery and scripts that need inline code right after them are excluded automatically. If something breaks, add its handle below."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:67
+msgid "Handles never to defer (comma separated)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:68
+msgid "Delay selected scripts until the visitor interacts"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:68
+msgid "Best for analytics, chat widgets and ad or social scripts. Only scripts that contain one of the keywords below are delayed."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:69
+msgid "Keywords of the scripts to delay"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:69
+msgid "One per line. Examples: googletagmanager, google-analytics, gtag(, connect.facebook.net, hotjar, tawk.to. Do not delay scripts your page needs to display."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:71
+msgid "Minify JavaScript files"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:71
+msgid "Creates a smaller copy of each local script (comments and spaces removed, nothing renamed). Files already minified and jQuery are skipped."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:72
+msgid "Combine JavaScript files that load one after another"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:72
+msgid "Only scripts that sit side by side are merged, in the same order; an inline script between two files keeps them apart. Fewer requests, but test your site after enabling it."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:73
+msgid "Scripts to leave alone"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:73 total-seo-complete-demo/src/Admin/SpeedPage.php:93
+msgid "One part of the file address per line, for example /plugins/my-plugin/"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:74
+msgid "Preload pages when the visitor hovers a link"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:74
+msgid "The next page starts loading a moment before the click. Skipped on slow connections, data-saver mode, carts, accounts and files."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:75
+msgid "Replace YouTube players with a preview image"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:75
+msgid "The video loads only when the visitor presses play, saving about 0.5 MB per video."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:78
+msgid "Automatic used CSS per page type"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:78
+msgid "Reads one example page of each type (home, posts, pages, categories, shop…), keeps the CSS rules that page can use, prints them inline and loads your full stylesheets afterwards without blocking. Rebuilt automatically when you change theme or plugins."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:85
+msgid "%1$s: %2$s KB (from %3$s KB)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:89
+msgid "Generate now"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:91
+msgid "Class names to always keep"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:91
+msgid "One per line; * is a wildcard. Useful for classes your scripts add after the page loads. Common ones (is-*, active, open, show…) are already kept."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:92
+msgid "Minify CSS files"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:92
+msgid "Creates a smaller copy of each local stylesheet (comments and spaces removed). Files that are already minified or use @import are skipped."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:93
+msgid "Stylesheets not to minify"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:94
+msgid "Load stylesheets without blocking rendering"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:94
+msgid "Needs the critical CSS below: that CSS is printed inline and the rest of the styles load afterwards. Without it, nothing changes. Wrong critical CSS makes the page flash while loading, so check it on mobile and desktop."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:95
+msgid "Critical CSS"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:95
+msgid "The styles needed to show the top of your pages. Generate them with a free tool (for example a critical CSS generator) and paste the result here, without style tags."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:96
+msgid "Stylesheet handles to keep loading normally (comma separated)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:98
+msgid "Connections and fonts"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:99
+msgid "Preconnect to these origins"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:99
+msgid "One full URL per line, for domains your page uses early (fonts, CDN). Example: https://fonts.gstatic.com"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:100
+msgid "DNS prefetch these origins"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:100
+msgid "A lighter hint for domains used later (analytics, ads)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:101
+msgid "Host Google Fonts on your own server"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:101
+msgid "Downloads the fonts once and serves them from your site: faster, no request to Google (better for GDPR) and text shows right away. If a download fails, the original link is kept."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:102
+msgid "Preload these font files"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:102
+msgid "One full URL per line, of .woff2 files used above the fold. Avoids a flash of unstyled text."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:104
+msgid "WordPress clean-up"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:105
+msgid "Remove useless tags from the head"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:105
+msgid "Generator, RSD, Windows Live Writer, shortlink and extra feed links."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:106
+msgid "Remove the emoji script and styles"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:107
+msgid "Remove the embed script (wp-embed)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:107
+msgid "Other sites will no longer be able to embed your posts as cards."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:108
+msgid "Remove jQuery Migrate"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:108
+msgid "Only safe if your theme and plugins do not use very old jQuery code."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:109
+msgid "Do not load Dashicons for visitors"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:109
+msgid "Some themes and plugins use these icons on the site: check it after enabling."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:110
+msgid "Remove version numbers from CSS and JS addresses"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:110
+msgid "Lets some proxies cache them, but browsers will not refresh a file after an update until its cache expires."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:111
+msgid "Heartbeat"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:112 total-seo-complete-demo/src/Admin/ToolsPage.php:138
+msgid "WordPress default"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:112
+msgid "Every 60 seconds"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:112
+msgid "Off on the public site"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:117
+msgid "CDN address"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/SpeedPage.php:117
+msgid "Files under wp-content and wp-includes are loaded from this address. Leave empty if you do not use a CDN."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:60
+msgid "Snippet saved."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:93 total-seo-complete-demo/src/Pkg/Tools.php:213
+msgid "Security"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:94
+msgid "Hide the WordPress version"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:94
+msgid "Removes the generator tag and the WordPress version from CSS and JS addresses. Plugin and theme versions are kept so browsers still refresh updated files."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:95
+msgid "Hide the user list from visitors"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:95
+msgid "Blocks /wp-json/wp/v2/users for people who are not logged in, so nobody can read your login names."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:96
+msgid "Block user enumeration by ?author=1"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:96
+msgid "Redirects those addresses to the home page instead of revealing the author URL."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:97
+msgid "Generic login error message"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:97
+msgid "Does not say whether the user name or the password was wrong."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:98
+msgid "Close XML-RPC"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:98
+msgid "Answers xmlrpc.php with an error before WordPress loads, so attacks cost almost nothing. Do not enable it if you use Jetpack or the WordPress mobile app."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:101
+msgid "Firewall"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:101
+msgid "Checks only the address and the browser name of each request, before WordPress builds the page. It cannot see form contents, so it is a first filter, not a replacement for a server firewall."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:102
+msgid "Block known attack tools (sqlmap, nikto, wpscan…)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:103
+msgid "Block addresses with SQL, script, file-access or code patterns"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:104
+msgid "Limit requests per visitor"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:104
+msgid "Counts page requests of visitors who are not logged in (one small database write each, or memory if you use an object cache)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:105
+msgid "Requests allowed per minute"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:106
+msgid "Never block these IP addresses"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:110
+msgid "When"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:110
+msgid "Reason"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:110
+msgid "Address"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:118 total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:20
+msgid "Security headers"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:118
+msgid "Each header is sent only if you set it. Test your site after each change: a strict content policy can block scripts, fonts or images."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:119
+msgid "Force HTTPS in browsers (HSTS, 1 year)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:119
+msgid "Only sent over HTTPS. Turn it on only when the whole site works over HTTPS."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:120
+msgid "Stop browsers from guessing file types (nosniff)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:121
+msgid "Allow your pages to be shown inside frames"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:122 total-seo-complete-demo/src/Admin/ToolsPage.php:126
+msgid "Do not set"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:122
+msgid "Only on this site"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:125
+msgid "Referrer policy"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:130
+msgid "Permissions policy"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:130
+msgid "Example: camera=(), microphone=(), geolocation=()"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:131
+msgid "Content security policy"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:131
+msgid "Advanced. Leave empty unless you know the policy your site needs."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:134
+msgid "Comments and revisions"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:135
+msgid "Turn off comments everywhere"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:135
+msgid "Closes comments and pings on all content, removes the Comments menu, the admin bar item and the REST endpoint. Existing comments stay in the database."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:136
+msgid "Also hide the comments that already exist"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:137
+msgid "Turn off pingbacks and trackbacks only"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:137
+msgid "Comments stay as they are."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:138
+msgid "Revisions kept per post"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:138
+msgid "Empty keeps the WordPress default (unlimited). 0 turns revisions off. Old revisions are removed with the database cleaner."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:140
+msgid "Maintenance mode"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:141
+msgid "Put the site in maintenance mode"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:141
+msgid "Visitors see a \"back soon\" page with the correct 503 status, so search engines understand it is temporary and do not drop your pages. Administrators (and the IPs below) still see the real site."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:142
+msgid "Response to visitors"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:142
+msgid "503 (temporary, best for search engines)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:142
+msgid "200 (normal page with a notice)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:144 total-seo-complete-demo/src/Modules/Tools/Tools.php:197
+msgid "Back soon"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:145
+msgid "Message"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:146
+msgid "Allowed IP addresses"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:146
+msgid "Separated by spaces, commas or new lines. They can see the site without logging in."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:148
+msgid "Tracking and verification"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:149
+msgid "Only the IDs are needed. Use Tag Manager, or Analytics and Pixel separately: using both for the same tags counts visits twice. Remember that in many countries visitors must accept cookies before these tags load."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:150
+msgid "Google Tag Manager ID"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:151
+msgid "Google Analytics 4 measurement ID"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:152
+msgid "Google Ads conversion ID"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:152
+msgid "Loads the Google tag for Ads remarketing and conversions. Counted as marketing: with the cookie banner it only loads after the visitor accepts marketing."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:153
+msgid "Google Ads purchase conversion label"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:153
+msgid "The part after the slash in the conversion tag, for example AbC-D_efG-h12345. With it, every completed order is reported to Google Ads with its value."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:154
+msgid "AdSense publisher ID"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:154
+msgid "Loads the AdSense Auto ads script. Counted as marketing, like Ads. The ads.txt file is served for you at /ads.txt unless a real file exists."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:155
+msgid "Facebook Pixel ID"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:156
+msgid "Search Console verification code"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:156
+msgid "Only the content value of the HTML tag method, not the whole tag."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:157
+msgid "Bing Webmaster verification code"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:158
+msgid "Load only if this cookie exists"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:158
+msgid "Optional. The name of the cookie your cookie banner sets when the visitor accepts. Works with the page cache because the check runs in the browser."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:160
+msgid "Load tags after the first interaction"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:160
+msgid "Keeps them out of the initial load, which helps Core Web Vitals. Visits without any interaction are not counted."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:161
+msgid "Shop events for Meta, Analytics and Ads (view product, add to cart, checkout, purchase)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:161
+msgid "Only with WooCommerce. They follow the same cookie consent as the tags. Meta Ads and Instagram use the same Pixel ID as above."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:162
+msgid "Do not track logged-in editors"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:165
+msgid "Login protection"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:165
+msgid "Locks an IP address after repeated failed logins. Nothing is stored in the database tables and nothing runs in the background."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:165
+msgid "Failed attempts allowed"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:165
+msgid "Lock duration (minutes)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:166
+msgid "Never lock these IPs"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:166
+msgid "Proxy"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:167
+msgid "My site is behind a proxy or CDN (Cloudflare…): read the visitor IP from its header"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:167
+msgid "Leave it off if you are not sure: otherwise anyone could fake their IP."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:181
+msgid "WordPress file check"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:181
+msgid "Compares the core files with the official ones from wordpress.org to spot changed, missing or unknown files. Runs only when you press the button."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:182
+msgid "Check core files"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:188
+msgid "%1$d files checked against WordPress %2$s on %3$s."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:189
+msgid "Modified files"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:189
+msgid "Missing files"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:189
+msgid "PHP files that are not part of WordPress"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:202
+msgid "Core files are intact."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:211
+msgid "Recent lockouts"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:216
+msgid "Unlock"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:236 total-seo-complete-demo/src/Pkg/Tools.php:206
+msgid "Code snippets"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:236
+msgid "Add HTML, JavaScript or CSS (inside style tags) to the head, the start of the body or the footer, on every page or only where you choose. PHP is not allowed here."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:238
+msgid "Your account is not allowed to save raw code (unfiltered_html)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:244
+msgid "Head"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:244
+msgid "Start of body"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:244
+msgid "Footer"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:247 total-seo-complete-demo/src/Admin/ToolsPage.php:267
+msgid "Pages"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:247 total-seo-complete-demo/src/Admin/ToolsPage.php:270
+msgid "Active"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:256
+msgid "New snippet"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:267
+msgid "all, home, type:post (a content type) or url:/blog/* (a path, * is a wildcard)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:268
+msgid "Show to"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:268
+msgid "Everyone"
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/ToolsPage.php:268
+msgid "Only visitors who are not logged in"
+msgstr ""
+
+#: total-seo-complete-demo/src/Demo.php:79
+msgid "Get the full version"
+msgstr ""
+
+#: total-seo-complete-demo/src/Demo.php:81
+msgid "Demo expired: Total SEO is switched off on this site."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/AI/Client.php:94
+msgid "Choose an AI provider first."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/AI/Client.php:99
+msgid "Enter a model name."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/AI/Client.php:102
+msgid "Save an API key first."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/AI/Client.php:126
+msgid "Enter a valid endpoint URL."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/AI/Client.php:149
+msgid "The provider returned an error (%1$d): %2$s"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/AI/Client.php:160
+msgid "The provider returned an empty answer."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:39
+msgid "No meta description and no excerpt or text to build one from"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:40
+msgid "Orphan content: no other page links to it"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:41
+msgid "Same title as other content"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:42
+msgid "Thin content (under 300 words)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:43
+msgid "Images without alt text"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:44
+msgid "No internal links"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:45
+msgid "Custom SEO title shorter than 30 or longer than 60 characters"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:46
+msgid "Custom meta description shorter than 120 or longer than 160 characters"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:47
+msgid "Heading 1 inside the text (the title is already the H1)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:48
+msgid "URL slug longer than 75 characters"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:49
+msgid "No focus keyword set (information only)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:209
+msgid "Search engines are allowed to index the site."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:209
+msgid "The site asks search engines not to index it (Settings → Reading). Nothing will rank until you change that."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:210
+msgid "The site uses HTTPS."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:210
+msgid "The site address does not use HTTPS."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:211
+msgid "Readable permalinks are on."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:211
+msgid "Permalinks are plain (?p=123). Use a readable structure in Settings → Permalinks."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:212
+msgid "The XML sitemap is on."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:212
+msgid "The XML sitemap module is off."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:213
+msgid "Meta tags are managed by Total SEO."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:213
+msgid "The meta tags module is off."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:214
+msgid "Structured data is on."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:214
+msgid "The structured data module is off."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:215
+msgid "A default social image is set."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:215
+msgid "No default social image: shared pages without a featured image will have no preview."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:217
+msgid "The site has a tagline."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:217
+msgid "The tagline is empty or the WordPress default."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:24
+msgid "Basics"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:25
+msgid "Titles and descriptions"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:26
+msgid "Indexing"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:27
+msgid "Structured data and social"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:29
+msgid "Speed and technical"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:30
+msgid "Google and measurement"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:31
+msgid "Online shop"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:34
+msgid "Search engines are allowed to index the site"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:34
+msgid "In Settings, Reading, untick \"Discourage search engines from indexing this site\". Nothing else matters while it is ticked."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:35
+msgid "The site uses HTTPS"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:35
+msgid "Install an SSL certificate (most hosts give one free), then set both addresses in Settings, General to https://. Google prefers secure pages."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:36
+msgid "Readable permalinks (not ?p=123)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:36
+msgid "In Settings, Permalinks, choose \"Post name\". Addresses with words rank and get clicked better. If you change it on a live site, keep the redirects module on."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:37
+msgid "The site has its own tagline"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:37
+msgid "In Settings, General, write a short tagline that says what the site is about. It is used in the home page title."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:39
+msgid "Only one SEO plugin is active"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:39
+#, php-format
+msgid "Another SEO plugin is active (%s)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:39
+msgid "Two SEO plugins print duplicated titles and tags. Use the Import tab to bring over your data, then deactivate the other plugin."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:42
+msgid "Meta tags module is on"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:42
+msgid "Turn on the Meta tags module in General: it prints the title, description, canonical and robots tags."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:43
+msgid "The title template contains the page title"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:43
+#, php-format
+msgid "In General, use a title template such as \"%%title%% %%sep%% %%sitename%%\" so each page has a different title."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:44
+msgid "The home page has its own title"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:44
+msgid "In General, write the home page title: your brand plus the main thing you offer, up to about 60 characters."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:45
+msgid "A default meta description is built when you do not write one"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:45
+msgid "In General, set the description template (the default %%excerpt%% works). Better still: write a unique description for your main pages in the panel under the editor."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:48
+msgid "Every page has a meta description or text to build one"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:48
+msgid "Open the Audit tab to see which pages, or use the AI autopilot to write them all in one go."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:50
+msgid "No duplicated titles"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:50
+msgid "Give each page its own title in the panel under the editor. Search engines struggle to choose between identical titles."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:54
+msgid "XML sitemap is generated and up to date"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:54
+msgid "A physical sitemap.xml file exists and hides the generated one. Delete it from your site root."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:54
+msgid "Turn on the Sitemap module, then submit /sitemap.xml in Google Search Console."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:55
+msgid "robots.txt is generated and points to the sitemap"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:55
+msgid "A physical robots.txt file exists and hides the generated one. Delete it from your site root."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:55
+msgid "Turn on the Robots module so robots.txt includes the sitemap address and your rules."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:56
+msgid "Redirects and the 404 log are on"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:56
+msgid "Turn on the Redirects module: it creates a 301 when you change an address and shows which broken addresses visitors ask for."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:57
+msgid "Search results and date archives are kept out of the index"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:57
+msgid "In Content types, set search results and date archives to noindex: they are thin and duplicate your content."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:58
+msgid "Breadcrumbs help visitors and search engines"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:58
+msgid "Turn on the Breadcrumbs module and place the shortcode or block in your theme; it also adds breadcrumb data."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:59
+msgid "IndexNow tells Bing and others about new pages at once"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:59
+msgid "Turn on the IndexNow module. Google does not use it, but Bing, Yandex and others do."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:60
+msgid "llms.txt helps AI assistants understand the site"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:60
+msgid "Turn on the llms.txt module and write a short introduction. It is a new, optional standard."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:62
+msgid "hreflang links connect your translations"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:62
+msgid "A multilingual plugin is active: turn on the Hreflang module so Google shows each visitor the right language."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:66
+msgid "Schema.org structured data is on"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:66
+msgid "Turn on the Schema module: it helps Google show rich results (stars, FAQ, products, breadcrumbs)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:68
+msgid "The business or person name is set"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:68
+msgid "In Schema, fill in the name of the organisation or person behind the site: it feeds Google's knowledge panel."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:69
+msgid "A logo is set for the organisation"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:69
+msgid "In Schema, add the address of your logo (square, at least 112 px)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:70
+msgid "Social profiles are linked"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:70
+msgid "In Schema, list your social profile addresses, one per line, so search engines connect them to your site."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:72
+msgid "Open Graph and Twitter cards are on"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:72
+msgid "In Social, turn on Open Graph: links shared on social networks show a title, description and image."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:73
+msgid "A default share image is set"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:73
+msgid "In Social, choose a default image (1200 × 630 px). It is used when a page has no image of its own."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:77
+msgid "Images have alt text"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:77
+msgid "Turn on the Images module and run the bulk fill, or let the AI autopilot write alt texts. Alt text helps accessibility and image search."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:80
+msgid "Content audit score: %d / 100"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:80
+msgid "Open the Audit tab and fix the problems with the biggest weight first: missing descriptions, orphan pages and thin content."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:82
+msgid "The content audit has not been run yet"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:82
+msgid "Open the Audit tab and press \"Run the audit\": it lists the pages with problems."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:86
+msgid "No broken links found in the last scan"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:86
+msgid "Open the Links tab, then edit or remove each broken link. They waste visitors' time and crawl budget."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:88
+msgid "Broken links have not been scanned yet"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:88
+msgid "Turn on the Links module and run a scan."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:90
+msgid "The AI autopilot fills in what is missing"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:90
+msgid "Connect an AI service in the AI tab and turn on the autopilot: it writes titles, descriptions, alt texts and schema for new content."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:93
+msgid "Page cache is on"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:93
+msgid "Turn on the Page cache in Speed. Fast pages rank better and convert better."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:94
+msgid "Images load lazily"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:94
+msgid "Turn on the Speed module and lazy-load. The first image is left alone so the page shows quickly."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:95
+msgid "Images are served as WebP or AVIF"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:95
+msgid "Turn on the WebP / AVIF module: images get much lighter without a visible loss."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:98
+msgid "PageSpeed / Core Web Vitals are connected"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:98
+msgid "Create a free PageSpeed API key (the Help tab has the steps) and paste it in the Google tab."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:99
+msgid "Google Search Console is connected"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:99
+msgid "Connect Search Console in the Google tab (steps in Help) and submit the sitemap there. It tells you which queries bring visitors and which pages have errors."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:101
+msgid "Visits are measured (Analytics or Tag Manager)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:101
+msgid "In Tools, paste your GA4 measurement ID or your Tag Manager ID. Without measurement you cannot tell what works."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:103
+msgid "Tracking tags wait for cookie consent"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:103
+msgid "Turn on the Cookies module in strict mode: tags then load only after the visitor accepts. It is required in the EU and the UK, and good practice elsewhere."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:108
+msgid "Products have structured data (price, stock, reviews)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:108
+msgid "Turn on the WooCommerce and Schema modules: Google can then show price and availability in results."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:109
+msgid "A product feed feeds Google Merchant Center and Meta"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:109
+msgid "Turn on the Product feed module and add its address in Google Merchant Center: your products can appear free in Google Shopping."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:110
+msgid "Short product and category addresses"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:110
+msgid "In Shop extras you can remove /product/ and /product-category/ from addresses. Do it before launch, or keep the redirects on."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Breadcrumbs/Breadcrumbs.php:25 total-seo-complete-demo/src/Modules/Breadcrumbs/Breadcrumbs.php:27
+msgid "Home"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Breadcrumbs/Breadcrumbs.php:76
+#, php-format
+msgid "Search: %s"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Breadcrumbs/Breadcrumbs.php:78
+msgid "Page not found"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Breadcrumbs/Breadcrumbs.php:91
+msgid "Breadcrumb"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cache/Cache.php:426
+msgid "Cache purged."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:30
+msgid "Post revisions"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:30
+msgid "Old revisions, keeping the most recent ones according to the rules below."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:31
+msgid "Auto drafts"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:31
+msgid "Empty drafts WordPress creates automatically, older than 7 days."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:32
+msgid "Trashed posts"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:32
+msgid "Posts and pages in the trash (deleted permanently)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:33
+msgid "Spam comments"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:33
+msgid "Comments marked as spam."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:34
+msgid "Trashed comments"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:34
+msgid "Comments in the trash."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:35
+msgid "Pingbacks and trackbacks"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:35
+msgid "Automatic notifications from other sites."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:36
+msgid "Expired transients"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:36
+msgid "Expired temporary cache entries stored in the options table."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:37
+msgid "oEmbed cache"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:37
+msgid "Cached embeds, regenerated automatically when needed."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:38
+msgid "Orphaned post meta"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:38
+msgid "Custom fields whose post no longer exists."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:39
+msgid "Orphaned comment meta"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:39
+msgid "Comment data whose comment no longer exists."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:40
+msgid "Orphaned term meta"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:40
+msgid "Term data whose term no longer exists."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:41
+msgid "Optimize tables"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Cleaner.php:41
+msgid "Reclaims unused space (OPTIMIZE TABLE) in tables with overhead."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Tables.php:147
+msgid "That table cannot be exported or dropped from here."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Tables.php:150
+msgid "The table is larger than 50 MB. Export it with your hosting tools first."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Cleaner/Tables.php:157 total-seo-complete-demo/src/Modules/Cleaner/Tables.php:178
+msgid "Could not write the backup file."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Comments/Comments.php:51
+msgid "Leave this field empty"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Comments/Comments.php:62
+msgid "Comment not sent"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Comments/Comments.php:73 total-seo-complete-demo/src/Modules/Comments/Comments.php:92
+msgid "Your comment looks like spam."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Comments/Comments.php:78
+msgid "Please wait a moment and try again."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Comments/Comments.php:83 total-seo-complete-demo/src/Modules/Hardening/Hardening.php:104 total-seo-complete-demo/src/Modules/Hardening/Hardening.php:111 total-seo-complete-demo/src/Modules/Hardening/Hardening.php:118
+msgid "Please complete the security check."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Comments/Comments.php:87
+msgid "Your comment contains too many links."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Comments/Comments.php:99
+msgid "Too many messages from your connection. Please try again later."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:63
+msgid "We value your privacy"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:64
+msgid "We use cookies to make this site work and, only if you agree, to measure how it is used and to show relevant content and ads. You can accept all, reject all or choose what you allow."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:65
+msgid "We use cookies and similar technologies. You can opt out of the sale or sharing of your personal information and of non-essential cookies at any time."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:66
+msgid "Accept all"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:67
+msgid "Reject all"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:68
+msgid "Customize"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:69
+msgid "Save my choices"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:70
+msgid "Do not sell or share my personal information"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:71 total-seo-complete-demo/src/Modules/Consent/Consent.php:168
+msgid "Cookie settings"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:72
+msgid "Privacy policy"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:73
+msgid "Cookie policy"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:74
+msgid "Always active"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:75
+msgid "Show cookies"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:76 total-seo-complete-demo/src/Modules/Consent/Consent.php:191
+msgid "No cookies in this category."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:81
+msgid "Close"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:82
+msgid "Your browser sends a Global Privacy Control signal, so marketing cookies are off."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:83
+msgid "This content needs cookies you have not accepted."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Consent.php:184
+msgid "Not classified yet"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:18
+msgid "Session"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:19
+msgid "1 minute"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:20
+msgid "30 minutes"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:21
+msgid "1 day"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:22
+msgid "2 days"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:23
+msgid "10 days"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:24
+msgid "3 months"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:25
+msgid "6 months"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:26
+msgid "1 year"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:27
+msgid "13 months"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:28
+msgid "2 years"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:35
+msgid "Tells visitors apart to produce anonymous statistics about how the site is used."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:36
+msgid "Used to show relevant advertising and to measure how well campaigns work."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:37
+msgid "Keeps the shopping cart and checkout working."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:40
+msgid "Keeps the state of a visit to produce anonymous statistics."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:42 total-seo-complete-demo/src/Modules/Consent/Known.php:43
+msgid "Limits how many requests are sent to Google Analytics."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:49
+msgid "Checks whether the browser accepts cookies."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:50
+msgid "Stores preferences and shows personalised ads in Google services."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:52
+msgid "Protects against abuse and spam."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:53 total-seo-complete-demo/src/Modules/Consent/Known.php:54
+msgid "Stores the choice about cookies in Google services."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:55
+msgid "Tells humans from bots to protect forms."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:59
+msgid "Estimates bandwidth to choose the video quality, and tracks views."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:60
+msgid "Stores the cookie choice for YouTube videos."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:61
+msgid "Keeps an anonymous ID to count video views."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:62 total-seo-complete-demo/src/Modules/Consent/Known.php:63
+msgid "Stores the video player preferences."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:64
+msgid "Collects statistics about videos watched."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:65 total-seo-complete-demo/src/Modules/Consent/Known.php:67 total-seo-complete-demo/src/Modules/Consent/Known.php:69 total-seo-complete-demo/src/Modules/Consent/Known.php:71
+msgid "Identifies a visitor to analyse behaviour anonymously."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:66
+msgid "Keeps the state of a visit to analyse behaviour anonymously."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:68
+msgid "Helps analyse behaviour anonymously."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:70
+msgid "Links page views of a visit together."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:80
+msgid "Routes requests to the right server."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:83 total-seo-complete-demo/src/Modules/Consent/Known.php:84
+msgid "Helps prevent fraud in payments."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:85
+msgid "Tells humans from bots to protect the site."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:86
+msgid "Remembers that a visitor passed the security check."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:87
+msgid "Keeps the visit together while you move around the site."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:91
+msgid "Remembers the products you looked at."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:92
+msgid "Remembers that you closed the store notice."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:93
+msgid "Remembers your name and e-mail when you comment."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:94
+msgid "Remembers the password of a protected post."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:95 total-seo-complete-demo/src/Modules/Consent/Known.php:96
+msgid "Remembers the language you chose."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:97
+msgid "Stores your cookie choices."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:98
+msgid "Keeps the site working."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:157
+msgid "Necessary"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:157
+msgid "Needed for the site to work (security, shopping cart, saving your choices). They cannot be turned off."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:158
+msgid "Preferences"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:158
+msgid "Remember your settings, such as language or the details you type in forms."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:159
+msgid "Statistics"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:159
+msgid "Help us understand how visitors use the site, without identifying anyone."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:160 total-seo-complete-demo/src/Pkg/Tools.php:216
+msgid "Marketing"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Consent/Known.php:160
+msgid "Used to show relevant advertising and to measure campaigns."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Duplicate/Duplicate.php:22
+msgid "Duplicate"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Duplicate/Duplicate.php:40
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Hardening/Hardening.php:64
+msgid "Incorrect login details."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Hardening/Hardening.php:82
+#, php-format
+msgid "[%s] Administrator login"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:18
+msgid "Compression (gzip)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:18
+msgid "Compresses HTML, CSS, JavaScript, JSON and SVG."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:19
+msgid "Browser caching"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:19
+msgid "Long expiry for images, fonts, CSS and JavaScript. Your files must change name when updated (WordPress does this with version numbers)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:20
+msgid "Adds X-Content-Type-Options, Referrer-Policy and X-Frame-Options."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:21
+msgid "Protect sensitive files"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:21
+msgid "Denies web access to wp-config.php, readme.html, license.txt and .log, .sql and .bak files."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:22
+msgid "Block xmlrpc.php"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:22
+msgid "Blocks the XML-RPC endpoint. Do not enable it if you use Jetpack or the WordPress mobile app."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:23
+msgid "Serve WebP/AVIF images"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:23
+msgid "Serves the converted copy of JPEG and PNG images to browsers that support it (needs the WebP / AVIF converter). If you use a CDN, make sure it varies its cache by the Accept header."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:126
+msgid "This server does not look like Apache or LiteSpeed, so .htaccess rules would have no effect."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:131
+msgid "The .htaccess file is not writable."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:137
+msgid "Could not create a backup of .htaccess, so nothing was changed."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:141
+msgid "Could not write the .htaccess file."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Htaccess/Htaccess.php:145
+msgid "The site returned a server error after the change, so the previous .htaccess was restored."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Login/Login.php:56
+msgid "Too many failed attempts. Try again in %d minutes."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:59
+msgid "Add item"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:60
+msgid "Type (any schema.org type)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:61
+msgid "Add property"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:62
+msgid "Property name"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:64
+msgid "Loading schema.org vocabulary…"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:65
+msgid "Could not load the schema.org vocabulary. You can still edit the JSON-LD below."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:66
+msgid "Unknown schema.org type."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:67
+msgid "Variables: %%title%%, %%excerpt%%, %%url%%, %%image%%, %%author%%, %%date_published%%, %%date_modified%%."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:69
+msgid "Yes"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:70
+msgid "No"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:71
+msgid "— choose —"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:83
+msgid "Suggest internal links"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:84
+msgid "Searching…"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:85
+msgid "No related content found."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:87
+msgid "Copied"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:88
+msgid "anchor text"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:107
+msgid "Write with AI"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:108
+msgid "Writing…"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:123
+msgid "SEO"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:124
+msgid "Readability"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:130 total-seo-complete-demo/src/Modules/Metabox/Metabox.php:214 total-seo-complete-demo/src/Pkg/Speed.php:123
+msgid "Scripts"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:132
+msgid "Advanced"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:136 total-seo-complete-demo/src/Modules/Metabox/TermFields.php:27
+msgid "Focus keyword"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:145 total-seo-complete-demo/src/Modules/Metabox/TermFields.php:28
+msgid "SEO title"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:148 total-seo-complete-demo/src/Modules/Metabox/TermFields.php:29
+msgid "Meta description"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:150
+#, php-format
+msgid "Leave title and description empty to use the automatic defaults (shown as placeholder). Variables: %%title%%, %%sitename%%, %%sep%%, %%excerpt%%, %%category%%."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:159
+msgid "Social title"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:161
+msgid "Social description"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:163
+msgid "Social image"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:166
+msgid "Empty fields fall back to the SEO title, the meta description and the featured image."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:172
+msgid "No structured data for this content"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:173
+msgid "Without custom items, the default for this content type is used (see Total SEO → Schema). Add items to replace it. Any schema.org type is available."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:175
+msgid "JSON-LD (advanced)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:188
+msgid "Search engine visibility"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:190
+msgid "Default for this content type"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:191
+msgid "Always index"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:192
+msgid "Do not index (noindex)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:194
+msgid "Do not follow links (nofollow)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:196
+msgid "Include in llms.txt as a key page"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:198
+msgid "Canonical URL"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:209
+msgid "Turn off scripts and styles that this page does not need. Open the page on the site while logged in so they appear here. Test the page afterwards: some scripts are needed by others."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:211
+msgid "Test mode: changes only affect administrators who are logged in."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:214
+msgid "Styles"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:242
+msgid "Nothing detected yet. View this page on the site while logged in, then reload this screen."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:314
+msgid "Good"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:315
+msgid "Needs improvement"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:316
+msgid "Problems found"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:317
+msgid "Set a focus keyword to get SEO recommendations."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:318
+msgid "The focus keyword appears in the SEO title."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:319
+msgid "The focus keyword does not appear in the SEO title."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:320
+msgid "The focus keyword appears in the meta description."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:321
+msgid "The focus keyword does not appear in the meta description."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:322
+msgid "The focus keyword appears in the URL slug."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:323
+msgid "The focus keyword does not appear in the URL slug."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:324
+msgid "The focus keyword appears in the first paragraph."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:325
+msgid "The focus keyword does not appear in the first paragraph."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:326
+msgid "The focus keyword appears in a subheading."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:327
+msgid "The focus keyword does not appear in any subheading (H2 to H6)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:328
+msgid "The focus keyword appears in an image alt text."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:329
+msgid "The focus keyword does not appear in any image alt text."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:330
+#, php-format
+msgid "Keyword density is %s per 100 words (recommended: 0.5 to 2.5)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:331
+#, php-format
+msgid "Keyword density is %s per 100 words. Use the keyword a bit more (recommended: 0.5 to 2.5)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:332
+#, php-format
+msgid "Keyword density is %s per 100 words. This looks like keyword stuffing (recommended: 0.5 to 2.5)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:333
+#, php-format
+msgid "The SEO title length (%s characters) is good."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:334
+#, php-format
+msgid "The SEO title is short (%s characters). Aim for 30 to 60."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:335
+#, php-format
+msgid "The SEO title is long (%s characters) and may be cut off. Aim for 30 to 60."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:336
+#, php-format
+msgid "The meta description length (%s characters) is good."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:337
+msgid "No meta description set: one is generated from your content."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:338
+#, php-format
+msgid "The meta description is short (%s characters). Aim for 120 to 160."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:339
+#, php-format
+msgid "The meta description is long (%s characters) and may be cut off. Aim for 120 to 160."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:340
+#, php-format
+msgid "The text has %s words."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:341
+#, php-format
+msgid "The text has %s words. Aim for at least 300."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:342
+#, php-format
+msgid "The text has only %s words. Aim for at least 300."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:343
+msgid "The text contains internal links."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:344
+msgid "Add at least one internal link."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:345
+msgid "The text contains external links."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:346
+msgid "Consider linking to a trustworthy external source."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:347
+msgid "The text contains images, all with alt text."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:348
+msgid "Add at least one image."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:349
+#, php-format
+msgid "%s images have no alt text."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:350
+msgid "The text is too short to analyse readability."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:351
+#, php-format
+msgid "Sentence length is good (%s of %s sentences are longer than 20 words)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:352
+#, php-format
+msgid "Some sentences are long (%s of %s are longer than 20 words). Try to shorten a few."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:353
+#, php-format
+msgid "Too many long sentences (%s of %s are longer than 20 words). Shorten them."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:354
+msgid "No paragraph is longer than 150 words."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:355
+#, php-format
+msgid "%s paragraphs are longer than 150 words. Split them."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:356
+msgid "The text is well structured with subheadings."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:357
+#, php-format
+msgid "Add subheadings to break up the text (a text of this length needs at least %s)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:358
+#, php-format
+msgid "Reading ease score is %s (approximate): easy to read."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:359
+#, php-format
+msgid "Reading ease score is %s (approximate): fairly difficult. Use shorter words and sentences."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:360
+#, php-format
+msgid "Reading ease score is %s (approximate): difficult. Use shorter words and sentences."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/Metabox.php:361
+msgid "characters"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/TermFields.php:41
+msgid "Search engines"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/TermFields.php:42
+msgid "Default"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/TermFields.php:43
+msgid "Do not index"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/TermFields.php:44
+msgid "Index"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Metabox/TermFields.php:45
+msgid "Empty fields are filled in by the AI autopilot if it is on. Variables such as %%term%% work in the title."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Redirects/Redirects.php:177
+msgid "The source URL is required."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Redirects/Redirects.php:185
+msgid "The target URL is required."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Redirects/Redirects.php:193
+msgid "The regular expression is not valid."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Redirects/Redirects.php:200
+msgid "Source and target are the same."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Redirects/Redirects.php:204
+msgid "A redirect for that URL already exists."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Snippets/Snippets.php:140
+msgid "%1$s (line %2$d)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Speed/Extras.php:191
+msgid "Play video"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Speed/UsedCss.php:82
+#, php-format
+msgid "Could not read %s"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Speed/UsedCss.php:86
+msgid "No stylesheets found."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Speed/UsedCss.php:109
+msgid "The used CSS is too large to inline for this template."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Speed/UsedCss.php:112
+msgid "Could not write the file."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Tools/Integrity.php:32
+msgid "Could not get the official file list from wordpress.org."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Tools/Integrity.php:41
+msgid "The check expired. Run it again."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Tools/Integrity.php:57
+msgid "%1$d of %2$d files checked…"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Tools/Integrity.php:75
+msgid "Done. Some files need attention."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Tools/Integrity.php:75
+msgid "Done. Core files are intact."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Tools/Tools.php:53
+msgid "The user name or password is not correct."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Tools/Tools.php:173
+msgid "Maintenance mode ON"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/Tools/Tools.php:198
+msgid "We are doing some maintenance. Please come back in a few minutes."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:29
+msgid "Individual"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:30
+msgid "Self-employed"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:31 total-seo-complete-demo/src/Pkg/Shop.php:116
+msgid "Company"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:36
+msgid "CIF"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:36
+msgid "DNI / NIE"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:60 total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:112 total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:119 total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:154
+msgid "Customer type"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:69 total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:155
+msgid "Tax ID (DNI / NIE / CIF)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:83
+msgid "The CIF is not valid. Check the letter, the digits and the control character."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:84
+msgid "The DNI or NIE is not valid. Check the digits and the letter."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:113 total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:120
+msgid "Tax ID"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/TaxIdFields.php:165
+msgid "The tax ID is not valid. Check the digits and the letter."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:67
+msgid "Buy now"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:92
+msgid "Log in to see the price"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:142
+msgid "Subtotal"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:146 total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:164
+msgid "Total"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:157 total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:198
+msgid "Invoice"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:158
+msgid "No."
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:159
+msgid "Date"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:160
+msgid "Bill to"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:162
+msgid "Qty"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:163
+msgid "Unit price"
+msgstr ""
+
+#: total-seo-complete-demo/src/Modules/WooPlus/WooPlus.php:205
+msgid "Download invoice (PDF)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Cookies.php:64
+msgid "Cookie consent: banner, cookie scanner and catalogue (GDPR, UK, US, Latin America)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Cookies.php:65
+msgid "Legal pages generator (legal notice, privacy, cookies, terms)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Cookies.php:72
+msgid "Cookies"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Cookies.php:78
+msgid "Legal pages"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Cookies.php:96
+msgid "Page"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:92
+msgid "Shop extras: checkout fields, buy now, hide prices, PDF invoices"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:93
+msgid "Abandoned cart e-mails for WooCommerce"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:94
+msgid "Wishlist for WooCommerce"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:95
+msgid "Product feed for Google Merchant Center and Meta catalogue"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:101
+msgid "Shop extras"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:102 total-seo-complete-demo/src/Pkg/Shop.php:150
+msgid "Abandoned carts"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:103 total-seo-complete-demo/src/Pkg/Shop.php:193
+msgid "Wishlist"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:104 total-seo-complete-demo/src/Pkg/Shop.php:205
+msgid "Product feed"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:113
+msgid "Checkout and catalogue"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:114
+msgid "Only active when WooCommerce is installed."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:116
+msgid "Remove these checkout fields"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:116
+msgid "Address line 2"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:116
+msgid "Phone"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:116
+msgid "Order notes"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:117
+msgid "Shorter product URLs: remove the base (/product/) from product addresses"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:117
+msgid "Old addresses redirect to the new ones with a 301. A page or post with the same address always wins over a product or category, so give them different names. Bases that contain %product_cat% are not supported. Check the shop after turning this on, and clear the page cache."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:118
+msgid "Shorter category URLs: remove the base (/product-category/)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:119
+msgid "Shorter tag URLs: remove the base (/product-tag/)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:120
+msgid "Shorter brand URLs: remove the base (/brand/)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:121
+msgid "Make the phone optional"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:122
+msgid "Add a \"Buy now\" button that goes straight to checkout"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:123
+msgid "Hide prices and the cart button from visitors who are not logged in"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:124
+msgid "Message shown instead (empty = automatic, translated)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:128
+msgid "Customer tax ID (DNI, NIE, CIF)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:129
+msgid "Adds a customer type (individual, self-employed, company) and a tax ID field to the billing address. It is saved with the order, shown in the order, in the customer profile, in My account, in the e-mails and on the PDF invoice."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:131
+msgid "Tax ID field"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:131
+msgid "Optional"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:131
+msgid "Required"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:132
+msgid "Check Spanish DNI, NIE and CIF numbers when the country is Spain"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:132
+msgid "Checks the format and the control letter. Other countries are not checked."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:136
+msgid "PDF invoices"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:137
+msgid "Creates a numbered PDF invoice for each completed order. Check with your accountant that the layout and numbering meet the rules of your country."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:139
+msgid "Create PDF invoices"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:140
+msgid "Number prefix"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:141
+msgid "Next invoice number"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:141
+msgid "Used only when no invoice has been created yet."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:142
+msgid "Your business details"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:142
+msgid "Name, tax ID, address, one per line. They appear at the top of the invoice."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:143
+msgid "Footer text"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:144
+msgid "Attach the invoice to the \"order completed\" e-mail"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:151
+msgid "Saves the cart of logged-in customers and of visitors who typed their e-mail at checkout, and e-mails them a link to finish the purchase. A completed order cancels the e-mails. Every e-mail has an unsubscribe link. Tell your customers in your privacy policy."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:153
+msgid "Also save carts of visitors who are not logged in (e-mail typed at checkout)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:154
+msgid "Notice under the e-mail field (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:154
+msgid "For example: We may e-mail you if you leave without paying."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:155
+msgid "Minutes without activity before a cart counts as abandoned"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:156
+msgid "Coupons are valid for (days)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:157
+msgid "Delete saved carts after (days)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:161
+msgid "E-mail 1"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:163 total-seo-complete-demo/src/Pkg/Shop.php:173 total-seo-complete-demo/src/Pkg/Shop.php:183
+msgid "Send this e-mail"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:164 total-seo-complete-demo/src/Pkg/Shop.php:174 total-seo-complete-demo/src/Pkg/Shop.php:184
+msgid "Hours after the cart is abandoned"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:165 total-seo-complete-demo/src/Pkg/Shop.php:175 total-seo-complete-demo/src/Pkg/Shop.php:185
+msgid "Subject (empty = a ready-made text)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:166 total-seo-complete-demo/src/Pkg/Shop.php:176 total-seo-complete-demo/src/Pkg/Shop.php:186
+msgid "Message (empty = a ready-made text)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:166 total-seo-complete-demo/src/Pkg/Shop.php:176 total-seo-complete-demo/src/Pkg/Shop.php:186
+msgid "You can use {name}, {items}, {link}, {coupon} and {shop}. Plain text; line breaks are kept."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:167 total-seo-complete-demo/src/Pkg/Shop.php:177 total-seo-complete-demo/src/Pkg/Shop.php:187
+msgid "Discount coupon in % (0 = none)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:171
+msgid "E-mail 2"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:181
+msgid "E-mail 3"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:194
+msgid "Adds a heart to products. Put [tseo_wishlist] on a page to show the saved products. It works with the page cache: the list is loaded by the browser."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:196
+msgid "Show the heart on product lists"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:197
+msgid "Show the heart on the product page"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:198
+msgid "Heart colour"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:199
+msgid "ID of the wishlist page (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:199
+msgid "Adds a \"View wishlist\" link on the product page. The ID is in the address when you edit the page."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:206
+msgid "A feed for Google Merchant Center and the Meta catalogue (Facebook and Instagram shops), at /total-seo-feed.xml on your site. It is built once a day and when a product changes, never while a visitor waits."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:208
+msgid "Condition"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:208
+msgid "New"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:208
+msgid "Refurbished"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:208
+msgid "Used"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:209
+msgid "Brand"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:209
+msgid "A taxonomy or attribute name (for example product_brand or pa_marca), or a fixed brand name. Empty uses the site name."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:210
+msgid "Custom field that holds the GTIN / EAN (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:211
+msgid "Google product category (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:211
+msgid "Number or full name from the Google list, applied to every product."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Shop.php:212
+msgid "Include products that are out of stock"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:109
+msgid "Database cleaner"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:110
+msgid "WebP / AVIF image converter (local, no external service)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:111
+msgid "Media tools: SVG upload, regenerate thumbnails, unused images, replace file"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:112
+msgid "CDN: purge Cloudflare and host caches together with the page cache"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:113
+msgid "Page cache (static HTML for visitors)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:114
+msgid "Speed optimizations (lazy-load, defer/delay JS, minify, clean-up, CDN)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:115
+msgid "Script and style manager (turn off what a page does not need)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:122
+msgid "Speed"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:124
+msgid "Database"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:131
+msgid "Media"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:141
+msgid "Uploads"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:143
+msgid "Allow SVG uploads (cleaned of scripts on upload)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:144
+msgid "Who can upload SVG"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:144
+msgid "Administrators"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:144
+msgid "Administrators and editors"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:145
+msgid "Add \"Replace file\" to the media library (keeps the same address)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:151
+msgid "When the cache is purged"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:152
+msgid "These actions follow the purges of the Speed tab (page cache), so turn that cache on first."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:154
+msgid "Also clear WP Rocket, LiteSpeed, SiteGround, Breeze, Nginx Helper and WP Engine caches if present"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:155
+msgid "Also purge Cloudflare"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:156
+msgid "Varnish address (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:156
+msgid "Where your Varnish server listens for PURGE requests, for example http://127.0.0.1:6081. Each purged address (and the whole cache on a full purge) is sent to it. Empty = off."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:157
+msgid "Send cache headers for Varnish, Cloudflare and other edge caches"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:157
+msgid "Public pages get s-maxage so the edge keeps them; the cart, checkout, account, logged-in visitors and pages with a WooCommerce cart get private, no-store headers. In Cloudflare also create a Cache Rule to cache HTML (\"Eligible for cache\"), because Cloudflare does not cache HTML by default."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:158
+msgid "Edge cache time in seconds"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:159
+msgid "Cloudflare zone ID"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:160
+msgid "Cloudflare API token"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:160
+msgid "Needs only the \"Cache Purge\" permission for this zone. Leave empty to keep the saved token."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:182
+msgid "Code snippets: PHP, HTML, JavaScript and CSS you can switch on and off"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:183
+msgid "Two-step login (authenticator app) for users who turn it on in their profile"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:184
+msgid "Email: SMTP, live test and e-mail log with resend"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:185
+msgid "Login protection (locks an IP after failed attempts)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:186
+msgid "Firewall: blocks attack tools and malicious requests"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:187
+msgid "Forms: contact forms with anti-spam (honeypot, timing, rate limit, CAPTCHA) and entries"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:188
+msgid "Comment anti-spam (hidden field, timing, links, blocked words, CAPTCHA)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:189
+msgid "Change the login address (hide wp-login.php and wp-admin)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:190
+msgid "Security extras: user name discovery, login alerts, CAPTCHA on login, malware scan"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:191
+msgid "Admin tools: search and replace in the database, roles, scheduled tasks"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:192
+msgid "Monitoring: health address for uptime monitors and fatal error alerts"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:193
+msgid "Marketing: pop-up, top bar, WhatsApp button, newsletter"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:194
+msgid "Custom content types and custom fields"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:195
+msgid "One-click duplicate for posts, pages and custom post types"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:196
+msgid "Tools: hide WP version, close XML-RPC, maintenance mode, tracking tags, code snippets"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:203
+msgid "Forms"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:204
+msgid "Email"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:205
+msgid "Tools"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:212
+msgid "Comments"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:214
+msgid "Admin tools"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:215 total-seo-complete-demo/src/Pkg/Tools.php:279
+msgid "Monitoring"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:217
+msgid "Custom types"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:226
+msgid "Comment anti-spam"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:227
+msgid "Stops spam before it reaches your moderation queue, without sending anything to an outside service."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:229
+msgid "Hidden trap field (bots fill it, people never see it)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:230
+msgid "Reject comments sent too fast (signed time check)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:231
+msgid "Minimum seconds to write a comment"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:232
+msgid "Links allowed in a comment"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:232
+msgid "More than this and the comment is rejected."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:233
+msgid "Comments per visitor per hour"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:233
+msgid "0 = no limit."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:234
+msgid "Blocked words"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:234
+msgid "One per line. A comment containing any of them is rejected (not case sensitive)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:235
+msgid "Also ask for the CAPTCHA set up in the Security tab"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:236
+msgid "Remove the website field (a favourite of spammers)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:237
+msgid "Close comments on posts older than (days)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:237
+msgid "0 = never."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:244
+msgid "Login address"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:245
+msgid "Moves the login page to an address only you know. The usual wp-login.php and wp-admin stop answering for visitors who are not logged in. Write the new address down: if you forget it, add define( 'TSEO_LOGIN_URL_OFF', true ); to wp-config.php to turn this off."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:247
+msgid "New login address"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:247
+msgid "Letters, numbers and dashes. Empty = feature off."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:248
+msgid "Old addresses show"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:248
+msgid "A \"page not found\" error"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:248
+msgid "The home page"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:253
+msgid "Hardening"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:255
+msgid "Block user name discovery (?author=1 and similar)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:256
+msgid "Hide the user list from the REST API for visitors"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:257
+msgid "Same message for a wrong user or a wrong password"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:258
+msgid "E-mail the site administrator when an administrator logs in"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:259
+msgid "Turn off the theme and plugin file editor"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:260
+msgid "Turn off application passwords"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:265
+msgid "CAPTCHA"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:266
+msgid "Turnstile and hCaptcha are free and do not track visitors. Create the keys in the provider's dashboard. The same keys serve comments and, if you want, login screens."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:268
+msgid "Service"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:269
+msgid "Site key"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:270
+msgid "Secret key"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:270
+msgid "Leave empty to keep the saved key."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:271
+msgid "Ask on the login form"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:272
+msgid "Ask on the registration form"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:273
+msgid "Ask on the password reset form"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:281
+msgid "Health address for uptime monitors (UptimeRobot, Better Stack…)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:281
+msgid "Answers \"ok\" in a few milliseconds without loading your theme."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:282
+msgid "Record fatal PHP errors and e-mail them (once per hour)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:283
+msgid "Send alerts to"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:283
+msgid "Empty uses the site administrator."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:289
+msgid "Pop-up"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:291
+msgid "Show a pop-up"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:292
+msgid "Content (HTML allowed)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:292
+msgid "You can place a newsletter form with [tseo_newsletter]."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:293
+msgid "Button text (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:294
+msgid "Button address"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:295
+msgid "Show it"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:295
+msgid "After some seconds"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:295
+msgid "After scrolling"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:295
+msgid "When the visitor is about to leave"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:296
+msgid "Seconds"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:297
+msgid "Scroll percentage"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:298
+msgid "Do not show it again for (days) once closed"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:299
+msgid "Only on the home page"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:303
+msgid "Top bar"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:305
+msgid "Show an announcement bar at the top"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:307
+msgid "Link (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:309
+msgid "Text colour"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:310
+msgid "Let visitors close it"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:314
+msgid "WhatsApp button"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:316
+msgid "Show a floating WhatsApp button"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:317
+msgid "Phone number with country code"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:317
+msgid "For example 34600111222 (digits only)."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:318
+msgid "First message (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:319
+msgid "Button colour"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:320
+msgid "Own icon or image (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:320
+msgid "Address of an image (PNG, SVG, WebP) from your media library. Empty uses the WhatsApp icon."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:321
+msgid "Size in pixels"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:322
+msgid "Accessible text and tooltip (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:323
+msgid "Bottom right"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:323
+msgid "Bottom left"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:327
+msgid "Newsletter"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:328
+msgid "The shortcode [tseo_newsletter] shows an e-mail field with the same anti-spam as the forms. Subscribers appear in the Forms tab, where you can export them."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:330
+msgid "E-mail me each new subscriber at (optional)"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:336
+msgid "Custom content types"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:337
+msgid "One per line: slug | Singular | Plural | icon (a dashicons name, optional) | options (optional: hierarchical, norest, noarchive). Example: project | Project | Projects | portfolio"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:339
+msgid "Types"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:343
+msgid "Custom fields"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:344
+msgid "One per line: content type | key | Label | type (text, textarea, number, url, email, date, image, select, checkbox) | options for select, separated by commas. Print a value with [tseo_field key=\"price\"] or tseo_field( 'price' ) in a template."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:346
+msgid "Fields"
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:429
+msgid "Saved, but the PHP has a syntax error, so the snippet stays off. The error is shown in the list."
+msgstr ""
+
+#: total-seo-complete-demo/src/Pkg/Tools.php:430
+msgid "You have reached the limit of 100 snippets."
+msgstr ""
+
+#: total-seo-complete-demo/total-seo-complete-demo.php:24
+msgid "Total SEO is already active from another folder (for example the complete bundle). Deactivate one of them."
+msgstr ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:606
+#, php-format
+msgid "%d image has no alt text."
+msgid_plural "%d images have no alt text."
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Admin/Admin.php:657
+#, php-format
+msgid "%d setting imported."
+msgid_plural "%d settings imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:210
+#, php-format
+msgid "Scan finished: %d new cookie found."
+msgid_plural "Scan finished: %d new cookies found."
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Admin/ConsentPage.php:313
+#, php-format
+msgid "%d cookie has no category yet. Choose one so it is listed and deleted correctly."
+msgid_plural "%d cookies have no category yet. Choose one so they are listed and deleted correctly."
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Admin/Runner.php:42
+#, php-format
+msgid "%d image updated."
+msgid_plural "%d images updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Admin/Runner.php:48 total-seo-complete-demo/src/Admin/Runner.php:53
+#, php-format
+msgid "%d item filled in."
+msgid_plural "%d items filled in."
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Admin/Runner.php:66
+#, php-format
+msgid "%d post imported."
+msgid_plural "%d posts imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Demo.php:85
+#, php-format
+msgid "Total SEO demo: %d day left."
+msgid_plural "Total SEO demo: %d days left."
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:151
+#, php-format
+msgid "%d page checked."
+msgid_plural "%d pages checked."
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Audit.php:156
+#, php-format
+msgid "%d page checked…"
+msgid_plural "%d pages checked…"
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:48
+#, php-format
+msgid "%d page has no meta description"
+msgid_plural "%d pages have no meta description"
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:50
+#, php-format
+msgid "%d page shares its title with another"
+msgid_plural "%d pages share their title with another"
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:77
+#, php-format
+msgid "%d image has no alt text"
+msgid_plural "%d images have no alt text"
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Modules/Audit/Checklist.php:86
+#, php-format
+msgid "%d broken link"
+msgid_plural "%d broken links"
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:269
+#, php-format
+msgid "%d file created."
+msgid_plural "%d files created."
+msgstr[0] ""
+msgstr[1] ""
+
+#: total-seo-complete-demo/src/Pkg/Speed.php:286
+#, php-format
+msgid "%d template processed."
+msgid_plural "%d templates processed."
+msgstr[0] ""
+msgstr[1] ""
+

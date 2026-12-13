@@ -1,0 +1,44 @@
+.tseo-box label { display: block; font-weight: 600; margin: 14px 0 4px; }
+.tseo-box input[type="text"], .tseo-box input[type="url"], .tseo-box textarea, .tseo-box select { width: 100%; max-width: 100%; }
+.tseo-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.tseo-light { width: 14px; height: 14px; border-radius: 50%; background: #c3c4c7; display: inline-block; }
+.tseo-light.tseo-good { background: #00a32a; }
+.tseo-light.tseo-ok { background: #dba617; }
+.tseo-light.tseo-bad { background: #d63638; }
+.tseo-tabs { display: flex; gap: 4px; border-bottom: 1px solid #c3c4c7; }
+.tseo-tab { background: none; border: 0; border-bottom: 3px solid transparent; padding: 8px 12px; cursor: pointer; font-size: 13px; }
+.tseo-tab.is-active { border-bottom-color: #2271b1; font-weight: 600; }
+.tseo-pane { display: none; }
+.tseo-pane.is-active { display: block; }
+.tseo-count { font-weight: 400; color: #646970; margin-left: 6px; }
+.tseo-count.is-over { color: #d63638; }
+.tseo-snippet { margin: 14px 0 0; padding: 12px 14px; border: 1px solid #dcdcde; border-radius: 6px; background: #fff; max-width: 600px; font-family: Arial, sans-serif; }
+.tseo-snippet-url { color: #202124; font-size: 12px; }
+.tseo-snippet-title { color: #1a0dab; font-size: 18px; line-height: 1.3; margin: 2px 0; }
+.tseo-snippet-desc { color: #4d5156; font-size: 13px; line-height: 1.5; }
+.tseo-checks { margin: 14px 0 0; padding: 0; list-style: none; }
+.tseo-checks li { position: relative; padding: 4px 0 4px 22px; }
+.tseo-checks li::before { content: ""; position: absolute; left: 2px; top: 10px; width: 10px; height: 10px; border-radius: 50%; background: #c3c4c7; }
+.tseo-checks li.tseo-good::before { background: #00a32a; }
+.tseo-checks li.tseo-ok::before { background: #dba617; }
+.tseo-checks li.tseo-bad::before { background: #d63638; }
+
+/* Settings pages */
+.tseo-wrap .form-table th { width: 220px; }
+.tseo-wrap code { background: #f0f0f1; padding: 1px 5px; }
+.tseo-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; max-width: 900px; }
+.tseo-card { background: #fff; border: 1px solid #c3c4c7; border-radius: 6px; padding: 12px 14px; }
+.tseo-card h3 { margin: 0 0 6px; }
+.tseo-help details { background: #fff; border: 1px solid #c3c4c7; border-radius: 6px; padding: 8px 14px; margin: 0 0 10px; max-width: 900px; }
+.tseo-help summary { cursor: pointer; font-weight: 600; }
+
+/* Schema builder */
+.tseo-sc-node { border: 1px solid #c3c4c7; border-left: 3px solid #2271b1; border-radius: 4px; padding: 10px; margin: 0 0 10px; background: #fff; }
+.tseo-sc-node .tseo-sc-node { margin: 6px 0 0; background: #f6f7f7; }
+.tseo-sc-row { display: grid; grid-template-columns: 150px 1fr 24px; gap: 8px; align-items: start; margin: 6px 0; }
+.tseo-sc-row label { margin: 4px 0 0; font-weight: 500; word-break: break-word; }
+.tseo-sc-value { display: flex; flex-direction: column; gap: 4px; }
+.tseo-sc-type { font-weight: 600; }
+.tseo-sc-add { display: flex; gap: 6px; margin-top: 8px; }
+.tseo-sc-add input { flex: 1; }
+.tseo-box input.is-invalid { border-color: #d63638; }
